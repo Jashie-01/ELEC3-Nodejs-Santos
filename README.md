@@ -73,7 +73,7 @@ For N1, run `npm install` first, because the `node_modules` folder is not includ
 
 ### N2: Modular Calculator
 
-![N2 output](set1/n2-calculator/screenshots/n2_output.png)
+![N2 output](set1/n2-calculator/screenshots/N2_output.png)
 
 ### N3: File Manager with fs and path
 
