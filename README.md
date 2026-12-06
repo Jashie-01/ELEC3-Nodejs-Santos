@@ -77,11 +77,11 @@ For N1, run `npm install` first, because the `node_modules` folder is not includ
 
 ### N3: File Manager with fs and path
 
-![N3 create](set1/n3-file-manager/screenshots/n3_create.png)
-![N3 read](set1/n3-file-manager/screenshots/n3_read.png)
-![N3 update](set1/n3-file-manager/screenshots/n3_update.png)
-![N3 delete](set1/n3-file-manager/screenshots/n3_delete.png)
-![N3 list](set1/n3-file-manager/screenshots/n3_list.png)
+![N3 create](set1/n3-file-manager/screenshots/N3_create.png)
+![N3 read](set1/n3-file-manager/screenshots/N3_read.png)
+![N3 update](set1/n3-file-manager/screenshots/N3_update.png)
+![N3 delete](set1/n3-file-manager/screenshots/N3_delete.png)
+![N3 list](set1/n3-file-manager/screenshots/N3_list.png)
 
 ### N4: Basic HTTP Server
 
